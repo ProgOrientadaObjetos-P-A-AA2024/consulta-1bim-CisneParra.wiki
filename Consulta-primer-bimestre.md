@@ -93,3 +93,11 @@ print(tupla_concatenada)  # Salida: (1, 2, 3, 4, 5, 6)
 
  Longitud de una tupla
 print(len(persona))  # Salida: 3
+
+
+
+
+## Bibliografia
+https://docs.python.org/3/tutorial/classes.html
+https://www.youtube.com/watch?v=ZDa-Z5JzLYM
+https://www.oreilly.com/library/view/fluent-python/9781491946237/
