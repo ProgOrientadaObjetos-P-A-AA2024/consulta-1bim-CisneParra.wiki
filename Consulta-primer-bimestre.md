@@ -22,6 +22,5 @@ class Persona:
         self.nombre = nombre
         self.edad = edad
         self.ocupacion = ocupacion
-
     def presentarse(self):
         print(f"Hola, mi nombre es {self.nombre}, tengo {self.edad} años y soy {self.ocupacion}.")
