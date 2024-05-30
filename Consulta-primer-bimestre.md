@@ -72,24 +72,24 @@ Se pueden concatenar tuplas utilizando el operador +.
 Se pueden obtener porciones de una tupla utilizando el operador de slicing [start:stop:step].
 Se puede obtener el número de elementos en una tupla utilizando la función len().
 ### Ejemplo 
-# Creación de tuplas
+ Creación de tuplas
 punto = (2, 3)
 persona = ("Juan", 30, "Ingeniero")
 
-# Acceso a elementos de una tupla
+ Acceso a elementos de una tupla
 print(punto[0])  # Salida: 2
 print(persona[1])  # Salida: 30
 
-# Emparejamiento de valores
+ Emparejamiento de valores
 x, y = (4, 5)
 print(x)  # Salida: 4
 print(y)  # Salida: 5
 
-# Concatenación de tuplas
+ Concatenación de tuplas
 tupla1 = (1, 2, 3)
 tupla2 = (4, 5, 6)
 tupla_concatenada = tupla1 + tupla2
 print(tupla_concatenada)  # Salida: (1, 2, 3, 4, 5, 6)
 
-# Longitud de una tupla
+ Longitud de una tupla
 print(len(persona))  # Salida: 3
